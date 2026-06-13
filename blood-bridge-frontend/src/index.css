@@ -1,0 +1,194 @@
+:root[data-theme="light"] {
+  --bg: #f8f9fa;
+  --bg2: #ffffff;
+  --bg3: #f1f3f5;
+  --text: #1a1a2e;
+  --text2: #555;
+  --primary: #e53935;
+  --primary-hover: #c62828;
+  --card: #ffffff;
+  --border: #e0e0e0;
+  --shadow: 0 4px 20px rgba(0,0,0,0.08);
+  --badge-pending: #fff3e0;
+  --badge-pending-text: #e65100;
+  --badge-accepted: #e8f5e9;
+  --badge-accepted-text: #2e7d32;
+  --badge-completed: #e3f2fd;
+  --badge-completed-text: #1565c0;
+  --badge-expired: #fce4ec;
+  --badge-expired-text: #880e4f;
+  --badge-cancelled: #f3e5f5;
+  --badge-cancelled-text: #6a1b9a;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0f0f1a;
+  --bg2: #1a1a2e;
+  --bg3: #16213e;
+  --text: #f0f0f0;
+  --text2: #aaa;
+  --primary: #e53935;
+  --primary-hover: #ef5350;
+  --card: #1a1a2e;
+  --border: #2a2a4a;
+  --shadow: 0 4px 20px rgba(0,0,0,0.4);
+  --badge-pending: #3e2800;
+  --badge-pending-text: #ffb74d;
+  --badge-accepted: #1b3a1f;
+  --badge-accepted-text: #81c784;
+  --badge-completed: #0d2137;
+  --badge-completed-text: #64b5f6;
+  --badge-expired: #3e0d1f;
+  --badge-expired-text: #f48fb1;
+  --badge-cancelled: #2a0d3e;
+  --badge-cancelled-text: #ce93d8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: background 0.3s, color 0.2s;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+.btn-outline:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.btn-sm {
+  padding: 6px 14px;
+  font-size: 13px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background: var(--bg3);
+  color: var(--text);
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--primary);
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text2);
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.badge-pending {
+  background: var(--badge-pending);
+  color: var(--badge-pending-text);
+}
+
+.badge-accepted {
+  background: var(--badge-accepted);
+  color: var(--badge-accepted-text);
+}
+
+.badge-completed {
+  background: var(--badge-completed);
+  color: var(--badge-completed-text);
+}
+
+.badge-expired {
+  background: var(--badge-expired);
+  color: var(--badge-expired-text);
+}
+
+.badge-cancelled {
+  background: var(--badge-cancelled);
+  color: var(--badge-cancelled-text);
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--text);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text2);
+}
+
+.empty-state svg {
+  margin-bottom: 16px;
+  opacity: 0.4;
+}
